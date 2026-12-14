@@ -8,11 +8,13 @@ That is what this account is for.
 
 #### What's here
 
-Small, careful projects. Each one comes with its data, its method and a script that rebuilds every number.
+Regulations, written as tested code. Every number points to the clause it came from.
 
 | Project | The question it answers |
 |---|---|
-| [rf-microwave-grad-projects](https://github.com/dhruvalpotla-telco/rf-microwave-grad-projects) | RF and microwave design work: a 20 dB coupler, a 5.8 GHz beam-steering front end, fading and diversity simulations. |
+| [rf-exposure-limits](https://github.com/dhruvalpotla-telco/rf-exposure-limits) | Does this radio need SAR testing? FCC, Canada's RSS-102 and ICNIRP 2020, side by side. |
+| [emc-limits](https://github.com/dhruvalpotla-telco/emc-limits) | How close is this emissions scan to the FCC Part 15 limit, once distance, detector and antenna factor are right? |
+| [rf-microwave-grad-projects](https://github.com/dhruvalpotla-telco/rf-microwave-grad-projects) | Design work from graduate school: a 20 dB coupler, a 5.8 GHz beam-steering front end, fading and diversity. With the simulation data. |
 
 #### How I work
 
